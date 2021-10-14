@@ -1,5 +1,5 @@
 1.5 - October 2021
-* Fix connection to Enterprise
+* Fix connection to Enterprise (Tested successfully on Windows and Mac. Note that unable to complete testing on Ubuntu due to certificate issues.)
 
 1.4 - March 2019
 * Migrate to AppStudio 5.0
