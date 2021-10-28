@@ -2,6 +2,7 @@
 * Fix connection to Enterprise 
   - Requires Tile Package Kreator to be added to Enterprise as a [registered app](https://github.com/Esri/TilePackageKreator/wiki/Add-Tile-Package-Kreator-as-a-registered-application-to-ArcGIS-Enterprise)
   - Tested successfully on Windows and Mac. Unable to complete testing on Ubuntu due to certificate issues
+* Fix ability to zoom in beyond level 11
 
 1.4 - March 2019
 * Migrate to AppStudio 5.0
